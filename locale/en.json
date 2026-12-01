@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Jenkins",
+    "description": "A Jenkins pill under the composer: connection state and the latest build result at a glance. Open it to search jobs, build with a parameter form (parameters whose Jenkins default is empty are flagged and blocked), follow the queue and build progress, and read the console tail with suspicious lines highlighted. Typing @ in the conversation picks a job directly (pinned first, Chinese title plus job name) and the model triggers it. The API token stays on this machine.",
+    "detail": "docs/DETAIL.md"
+  }
+}

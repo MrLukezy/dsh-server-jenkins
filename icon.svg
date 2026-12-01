@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Jenkins pipeline">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#223047" />
+  <g stroke="#6fb3ff" stroke-width="2.6" stroke-linecap="round">
+    <path d="M32 20.5v4.2" />
+    <path d="M32 35v4.2" />
+  </g>
+  <g fill="none" stroke="#6fb3ff" stroke-width="2.6">
+    <rect x="18" y="12" width="28" height="9" rx="4.5" />
+    <rect x="18" y="26.5" width="28" height="9" rx="4.5" />
+  </g>
+  <rect x="18" y="41" width="28" height="9" rx="4.5" fill="#3fbf7f" />
+  <path d="M26 45.5l2.8 2.8 5.4-5.6" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

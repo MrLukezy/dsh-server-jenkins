@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Jenkins",
+    "description": "输入框下方一个 Jenkins 胶囊：显示连接状态与最近一次构建结果；点开可搜索 job、按参数触发构建（默认值为空的参数会拦住并标必填）、看队列与构建进度、读 console 日志尾部并标出可疑报错。也能在对话里敲 @ 直接挑 job（固定优先、中文名+原名），模型据此触发。API Token 只存在本机。",
+    "detail": "docs/DETAIL.md"
+  }
+}
